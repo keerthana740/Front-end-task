@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+.main-card {
+  width: 100%;
+  background: #121717;
+  border: 1px solid #1f2a2a;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.title {
+  color: #ffffff;
+  font-weight: bold;
+  margin: 0;
+}
+
+.menu {
+  cursor: pointer;
+  color: #9ca3af;
+  font-size: 24px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #1f2a2a;
+}
+
+.row:hover {
+  background: #162d22;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title-row {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.amount-row {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.date-row {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
